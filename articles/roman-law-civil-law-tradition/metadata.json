@@ -1,0 +1,18 @@
+{
+  "title": "Roman Law and the Civil Law Tradition",
+  "slug": "roman-law-civil-law-tradition",
+  "repo": "roman-law-civil-law-tradition-research",
+  "article_map_url": "https://sustainablecatalyst.com/roman-law-civil-law-tradition/",
+  "cluster_url": "https://sustainablecatalyst.com/legal-traditions-comparative-governance/",
+  "status": "planned",
+  "series": "Legal Traditions & Comparative Governance",
+  "parent_pillar": "Global Governance",
+  "format": "International Law-style lightweight research repository",
+  "languages": [
+    "SQL",
+    "CSV",
+    "Python",
+    "Markdown"
+  ],
+  "not_legal_advice": true
+}

@@ -1,0 +1,7 @@
+priority,source_type,description
+1,primary_legal_material,"Codes, court records, treaties, statutes, constitutions, judgments, official institutional records."
+2,primary_historical_material,"Tablets, inscriptions, manuscripts, archival records, royal edicts, administrative documents."
+3,scholarly_book,"University press books, edited collections, monographs, and major scholarly syntheses."
+4,peer_reviewed_article,Journal articles and law review articles from reputable academic publications.
+5,institutional_report,"UN, ILO, court, archive, museum, university, and official organization materials."
+6,reference_source,"Encyclopedias, research guides, bibliographies, and curated academic overviews."
